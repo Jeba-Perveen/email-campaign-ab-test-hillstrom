@@ -1,13 +1,12 @@
 # Email Campaign A/B/C Test: Hillstrom Dataset
 Did marketing emails increase website visits, purchases and spend, and which email version worked better?
 
+```
 email-campaign-ab-test-hillstrom/
 ├── README.md
 ├── Email_Campaign_AB_Test_Hillstrom.ipynb
 ├── Jeba_Perveen_Email_Campaign_AB_Test_Report.pdf
-├── requirements.txt
-├── .gitignore
-└── images/                
+```              
 
 ## Overview
 A retailer randomly split 64,000 customers into three groups: a Men's email, a Women's email and no email (control). Visits, purchases and spend were tracked for two weeks. This project checks that the groups were comparable, tests whether each email changed customer behaviour, estimates how large the gains were, and translates the result into extra revenue.
@@ -67,4 +66,4 @@ Both emails are worth sending, and the Men's email performed best. Whether a cam
 Python, pandas, statsmodels, matplotlib, Jupyter Notebook
 
 ## Author
-Jeba Perveen | [LinkedIn]([[add-your-link](https://www.linkedin.com/in/jeba-perveen)])
+Jeba Perveen | [LinkedIn](https://www.linkedin.com/in/jeba-perveen)

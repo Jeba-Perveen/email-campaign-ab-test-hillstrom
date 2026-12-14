@@ -5,7 +5,7 @@ Did marketing emails increase website visits, purchases and spend, and which ema
 email-campaign-ab-test-hillstrom/
 ├── README.md
 ├── Email_Campaign_AB_Test_Hillstrom.ipynb
-├── Jeba_Perveen_Email_Campaign_AB_Test_Report.pdf
+├── Hillstrom_Email_AB_Test_Summary.pdf
 ```              
 
 ## Overview

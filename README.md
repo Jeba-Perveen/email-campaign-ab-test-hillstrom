@@ -4,7 +4,7 @@ Did marketing emails increase website visits, purchases and spend, and which ema
 email-campaign-ab-test-hillstrom/
 ├── README.md
 ├── Email_Campaign_AB_Test_Hillstrom.ipynb
-├── Hillstrom_Email_AB_Test_Summary.pdf
+├── Hillstrom_Email_AB_Test_Summary.pdf/
 
 ## Overview
 A retailer randomly split 64,000 customers into three groups: a Men's email, a Women's email and no email (control). Visits, purchases and spend were tracked for two weeks. This project checks that the groups were comparable, tests whether each email changed customer behaviour, estimates how large the gains were, and translates the result into extra revenue.
